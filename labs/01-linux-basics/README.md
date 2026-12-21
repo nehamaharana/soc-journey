@@ -1,3 +1,4 @@
+
 # Lab 01: Linux basics
 ## Goal
 knowing my way in UBUNTU
@@ -21,3 +22,6 @@ Since Linux is case sensitive: Notes and notes are different.
 By changing the name back to the one i used in the commands
 ## How I checked the fix
 The content was displayed without error on the terminal
+
+
+<img width="1207" height="600" alt="Screenshot 2026-12-21 231557" src="https://github.com/user-attachments/assets/6900fc43-b4d9-41bb-96c6-0fea8fdf24c7" />
