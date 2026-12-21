@@ -11,7 +11,7 @@ I wanted to get started after procrastinating and getting scared of the very thi
 - Kali VM
 
 ## Progress (Phase 1)
-- [ ] Lab 01: Linux basics
+- [x] Lab 01: Linux basics
 - [ ] Lab 02: Users and permissions
 - [ ] Lab 03: Web server
 - [ ] Lab 04: SSH
